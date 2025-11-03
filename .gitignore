@@ -1,2 +1,4 @@
 .env
 hf_cache/
+local_diarization_model/
+venv/
