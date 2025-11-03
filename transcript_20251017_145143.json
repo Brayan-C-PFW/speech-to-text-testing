@@ -1,0 +1,88 @@
+{
+  "segments": [
+    {
+      "start": 6.713,
+      "end": 7.074,
+      "text": "Hello.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 7.634,
+      "end": 8.155,
+      "text": "Hello.",
+      "speaker": "Speaker 2"
+    },
+    {
+      "start": 8.436,
+      "end": 8.876,
+      "text": "Oh, hello.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 8.916,
+      "end": 9.798,
+      "text": "I didn't know you were there.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 9.838,
+      "end": 11.099,
+      "text": "Neither did I.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 11.119,
+      "end": 11.26,
+      "text": "Okay.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 11.28,
+      "end": 12.501,
+      "text": "I thought, you know, I heard of deep.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 12.542,
+      "end": 14.184,
+      "text": "This is Diane in New Jersey.",
+      "speaker": "Speaker 1"
+    },
+    {
+      "start": 14.444,
+      "end": 17.769,
+      "text": "And I'm Sheila and Texas originally from Chicago.",
+      "speaker": "Speaker 2"
+    },
+    {
+      "start": 17.789,
+      "end": 20.113,
+      "text": "Oh, I'm originally from Chicago also.",
+      "speaker": "Speaker 3"
+    },
+    {
+      "start": 20.173,
+      "end": 21.475,
+      "text": "I'm in New Jersey now though.",
+      "speaker": "Speaker 3"
+    },
+    {
+      "start": 21.935,
+      "end": 23.978,
+      "text": "Well, there is not much difference.",
+      "speaker": "Speaker 2"
+    },
+    {
+      "start": 24.058,
+      "end": 27.423,
+      "text": "At least, you know, they all call me a Yankee down here.",
+      "speaker": "Speaker 2"
+    },
+    {
+      "start": 27.483,
+      "end": 29.987,
+      "text": "So I don't hear that New Jersey now.",
+      "speaker": "Speaker 1"
+    }
+  ]
+}
